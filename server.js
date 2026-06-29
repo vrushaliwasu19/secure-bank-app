@@ -104,7 +104,7 @@ function validateOrigin(req, res, next) {
 
     const origin = req.headers.origin;
 
-    if (origin && origin !== "http://localhost:3000") {
+    if (origin && origin !== "https://secure-bank-app-y5mi.onrender.com") {
 
         return res.status(403).send(`
             <h1>403 Forbidden</h1>
@@ -181,5 +181,5 @@ validateCSRF,
   `);
 });
 app.listen(3000, () => {
-  console.log('Bank app running on http://localhost:3000');
+  console.log('Bank app running on https://secure-bank-app-y5mi.onrender.com');
 });
