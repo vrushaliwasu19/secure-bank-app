@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Transfer Money</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Transfer Funds</h1>
+
+  <form method="POST" action="/transfer">
+
+    <!-- SECURITY: Hidden CSRF Token -->
+    <input
+        type="hidden"
+        name="_csrf"
+        value="<%= csrfToken %>">
+
+    <input type="text" name="to" placeholder="Recipient" required>
+
+    <input type="number" name="amount" placeholder="Amount" required>
+
+    <button type="submit">Transfer</button>
+
+</form>
+</div>
+
+</body>
+</html>
